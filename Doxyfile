@@ -1,0 +1,10 @@
+PROJECT_NAME           = "Bank Account"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = bank.h bank.cpp
+FILE_PATTERNS          = *.h *.cpp
+RECURSIVE              = NO
+EXTRACT_ALL            = YES
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+QUIET                  = YES
